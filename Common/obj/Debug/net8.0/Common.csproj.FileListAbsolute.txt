@@ -1,0 +1,14 @@
+E:\Uni\Web 2\FinalProject\Common\bin\Debug\net8.0\Common.deps.json
+E:\Uni\Web 2\FinalProject\Common\bin\Debug\net8.0\Common.runtimeconfig.json
+E:\Uni\Web 2\FinalProject\Common\bin\Debug\net8.0\Common.dll
+E:\Uni\Web 2\FinalProject\Common\bin\Debug\net8.0\Common.pdb
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.csproj.AssemblyReference.cache
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.dll
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\refint\Common.dll
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.pdb
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\Common.genruntimeconfig.cache
+E:\Uni\Web 2\FinalProject\Common\obj\Debug\net8.0\ref\Common.dll
