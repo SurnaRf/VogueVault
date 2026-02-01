@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.21" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.8" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Infrastructure\RequestDTOs\Auth\" />
+    <Folder Include="Infrastructure\RequestDTOs\Brands\" />
+    <Folder Include="Infrastructure\RequestDTOs\Categories\" />
+    <Folder Include="Infrastructure\RequestDTOs\ClothingItems\" />
+    <Folder Include="Infrastructure\RequestDTOs\FavouriteItems\" />
+    <Folder Include="Infrastructure\RequestDTOs\OutfitItems\" />
+    <Folder Include="Infrastructure\RequestDTOs\Outfits\" />
+    <Folder Include="Infrastructure\RequestDTOs\Shared\" />
+    <Folder Include="Infrastructure\RequestDTOs\Users\" />
+    <Folder Include="Infrastructure\ResponseDTOs\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Auth\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Brands\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Categories\" />
+    <Folder Include="Infrastructure\ResponseDTOs\ClothingItems\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Outfits\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Shared\" />
+    <Folder Include="Infrastructure\ResponseDTOs\Users\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+</Project>

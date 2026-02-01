@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.21" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.8" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Infrastructure\" />
+    <Folder Include="Infrastructure\RequestDTOs\" />
+    <Folder Include="Infrastructure\RequestDTOs\Auth\" />
+    <Folder Include="Infrastructure\RequestDTOs\Brand\" />
+    <Folder Include="Infrastructure\RequestDTOs\Category\" />
+    <Folder Include="Infrastructure\RequestDTOs\Shared\" />
+    <Folder Include="Infrastructure\RequestDTOs\Users\" />
+    <Folder Include="Infrastructure\ResponseDTOs\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+</Project>
